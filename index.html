@@ -12,19 +12,6 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
-  /* Bouton Voir + agrandissement */
-.zoom{position:relative}
-.zoom img{cursor:zoom-in}
-.zoom button{position:absolute;right:12px;bottom:12px;padding:8px 16px;border:0;border-radius:999px;background:rgba(15,58,8,.88);color:#fff;font:600 .85rem Poppins,sans-serif;cursor:pointer;transition:opacity .2s,transform .2s}
-@media (hover:hover){
-.zoom button{opacity:0;transform:translateY(6px)}
-.zoom:hover button,.zoom button:focus-visible{opacity:1;transform:none}
-}
-.lb{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:16px;background:rgba(5,20,3,.93)}
-.lb.open{display:flex}
-.lb figure{margin:0;text-align:center;color:#fff;font-size:.85rem}
-.lb img{max-width:100%;max-height:calc(100vh - 90px);object-fit:contain;border-radius:6px;display:block;margin:0 auto 10px}
-.lb button{position:absolute;top:14px;right:14px;width:44px;height:44px;border:0;border-radius:50%;background:var(--gold);color:var(--deep);font-size:1.6rem;line-height:1;cursor:pointer}
   
 <style>
 :root{--green:#1a600a;--deep:#0f3a08;--gold:#d9a03a;--brown:#8b4a1b;--mist:#f1f5ee;--ink:#1d2a1a;--line:#d6ddd1}
@@ -104,6 +91,21 @@ background-image:radial-gradient(circle at 8px 8px,#7c8270 2px,transparent 3px),
 .contact address a{font-weight:600}
 footer{background:#0a2606;color:#9fb597;font-size:.8rem;padding:22px 0;text-align:center}
 @media(max-width:860px){nav{display:none}.hero .wrap,.duo,.contact .wrap{grid-template-columns:1fr}.facts ul,.steps{grid-template-columns:1fr 1fr}.facts li:nth-child(2){border:0}section{padding:52px 0}}
+
+/* Bouton Voir + agrandissement */
+.zoom{position:relative}
+.zoom img{cursor:zoom-in}
+.zoom button{position:absolute;right:12px;bottom:12px;padding:8px 16px;border:0;border-radius:999px;background:rgba(15,58,8,.88);color:#fff;font:600 .85rem Poppins,sans-serif;cursor:pointer;transition:opacity .2s,transform .2s}
+@media (hover:hover){
+.zoom button{opacity:0;transform:translateY(6px)}
+.zoom:hover button,.zoom button:focus-visible{opacity:1;transform:none}
+}
+.lb{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:16px;background:rgba(5,20,3,.93)}
+.lb.open{display:flex}
+.lb figure{margin:0;text-align:center;color:#fff;font-size:.85rem}
+.lb img{max-width:100%;max-height:calc(100vh - 90px);object-fit:contain;border-radius:6px;display:block;margin:0 auto 10px}
+.lb button{position:absolute;top:14px;right:14px;width:44px;height:44px;border:0;border-radius:50%;background:var(--gold);color:var(--deep);font-size:1.6rem;line-height:1;cursor:pointer}
+  
 </style>
 </head>
 <body>
